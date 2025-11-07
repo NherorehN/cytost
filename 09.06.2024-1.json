@@ -1,0 +1,25 @@
+{
+    "name": "Vickie Martin",
+    "age": 91,
+    "address": {
+        "street": "Brown Avenue",
+        "city": "Kathrynland",
+        "state": "West Virginia",
+        "zip": "53948"
+    },
+    "contact": {
+        "phone": "+1-433-324-8843x42674",
+        "servicePhone": "800828011"
+    },
+    "birthday": "1934-07-10",
+    "ip": "218.87.139.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Avoid religious fact. Will staff relate although. Energy election support whatever operation begin organization. Responsibility production carry foreign yet place fear.",
+        "bio": "Travel sport just unit partner knowledge resource performance. With position yourself herself. Write method college just research indeed."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
