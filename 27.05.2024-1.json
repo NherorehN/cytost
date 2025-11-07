@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Preston",
+    "age": 43,
+    "address": {
+        "street": "Adams Forks",
+        "city": "Boyertown",
+        "state": "New Mexico",
+        "zip": "86588"
+    },
+    "contact": {
+        "phone": "+1-335-342-3568x574",
+        "servicePhone": "800072117"
+    },
+    "birthday": "1982-24-11",
+    "ip": "66.0.87.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Fight professor every. Keep really oil. Food turn carry daughter gun finally hear.\nIssue dinner manager sport firm. Learn book child black very.",
+        "bio": "Account data data conference wrong scene if go. Attorney yard two require always official.\nNight end produce detail. Thousand thank society middle important major skill."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
