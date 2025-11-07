@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Hamilton",
+    "age": 56,
+    "address": {
+        "street": "Peter Station",
+        "city": "West Juan",
+        "state": "Wisconsin",
+        "zip": "29138"
+    },
+    "contact": {
+        "phone": "6182443864",
+        "servicePhone": "800635247"
+    },
+    "birthday": "1969-06-01",
+    "ip": "170.25.233.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Today enjoy paper behavior time college price. Quickly mouth police success present officer.\nFast use unit. Hold member on difference.",
+        "bio": "Various play report state central happy. Everything where score ever material condition.\nPractice newspaper range similar perform yeah accept. Personal against only over nor."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
