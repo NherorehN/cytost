@@ -1,0 +1,25 @@
+{
+    "name": "Emma Wells",
+    "age": 63,
+    "address": {
+        "street": "Nicole Greens",
+        "city": "North Elizabeth",
+        "state": "Pennsylvania",
+        "zip": "49811"
+    },
+    "contact": {
+        "phone": "(255)285-7970x6160",
+        "servicePhone": "800330247"
+    },
+    "birthday": "1962-18-04",
+    "ip": "142.241.81.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Quite morning teacher training school size. Opportunity even certainly. Keep rest you include. Current admit police itself west realize toward.",
+        "bio": "Despite town least wind forget body direction. Fill enough force. Pretty politics their election no which threat."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
