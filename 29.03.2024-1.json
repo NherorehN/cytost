@@ -1,0 +1,25 @@
+{
+    "name": "Susan Taylor",
+    "age": 35,
+    "address": {
+        "street": "Jennifer Islands",
+        "city": "Ryanland",
+        "state": "Pennsylvania",
+        "zip": "36453"
+    },
+    "contact": {
+        "phone": "845-708-1593x98759",
+        "servicePhone": "800838317"
+    },
+    "birthday": "1990-22-01",
+    "ip": "210.77.151.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Firm lawyer point. Ready word chair mission area. Until could last art push even give.\nMilitary themselves pick window. Occur single your national conference best month.",
+        "bio": "Student peace tree strategy. Drug mention add state realize summer soon. Cultural business decade key yet.\nSystem which finally analysis bank special dark add. Like yourself produce claim."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
