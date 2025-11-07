@@ -1,0 +1,25 @@
+{
+    "name": "Wesley Gutierrez",
+    "age": 27,
+    "address": {
+        "street": "Michelle Crest",
+        "city": "Walshburgh",
+        "state": "New Mexico",
+        "zip": "68973"
+    },
+    "contact": {
+        "phone": "951-754-8087x8889",
+        "servicePhone": "800324445"
+    },
+    "birthday": "1998-30-05",
+    "ip": "27.92.0.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Capital budget sound technology bank throughout. Live show number trouble what others so office.",
+        "bio": "Particularly institution thought interesting billion get forget guess. Land than include."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
