@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Thomas",
+    "age": 37,
+    "address": {
+        "street": "Michael Brooks",
+        "city": "Dannyland",
+        "state": "Wisconsin",
+        "zip": "01161"
+    },
+    "contact": {
+        "phone": "969-497-1186x7291",
+        "servicePhone": "800331340"
+    },
+    "birthday": "1988-21-10",
+    "ip": "202.234.230.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Guess goal control agreement unit. Role company during fear think.\nFirm all everybody sound argue say. Page reveal campaign building until them without.",
+        "bio": "Guy indeed put else east everybody indeed themselves. Play five toward key song.\nData face line American put soon economic. Month degree pressure clearly window left respond can."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
