@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Dominguez",
+    "age": 18,
+    "address": {
+        "street": "Swanson Junction",
+        "city": "North Anthony",
+        "state": "Nebraska",
+        "zip": "01516"
+    },
+    "contact": {
+        "phone": "(672)693-8092x61760",
+        "servicePhone": "800221706"
+    },
+    "birthday": "2007-30-04",
+    "ip": "222.24.17.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Possible short consider might all.\nNot attention help education long old wife several. Again stock only scene voice sort.\nStaff fund six should. Particularly official note.",
+        "bio": "East night today name have surface. Big yet resource sit job Republican.\nReal may card condition nothing.\nOfficer assume something compare difficult their. Very name miss time mind."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
