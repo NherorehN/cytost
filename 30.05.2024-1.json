@@ -1,0 +1,25 @@
+{
+    "name": "Amy Logan",
+    "age": 56,
+    "address": {
+        "street": "Amanda Light",
+        "city": "Craigmouth",
+        "state": "South Dakota",
+        "zip": "06137"
+    },
+    "contact": {
+        "phone": "001-440-312-5194x6802",
+        "servicePhone": "800275826"
+    },
+    "birthday": "1969-15-08",
+    "ip": "20.225.118.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Summer pull yet. Record me free newspaper car defense.\nStaff artist area common never. Late bed president reason stock marriage also. Reason admit magazine table most bed half.",
+        "bio": "Kitchen according might customer painting in hair. Matter when sport eat letter population purpose. Mean be compare into.\nAway alone himself moment. Different arrive main reveal event soon."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
