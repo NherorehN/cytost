@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Walls",
+    "age": 80,
+    "address": {
+        "street": "Bruce Parks",
+        "city": "Jerrymouth",
+        "state": "New York",
+        "zip": "83265"
+    },
+    "contact": {
+        "phone": "+1-598-378-1024x4514",
+        "servicePhone": "800270670"
+    },
+    "birthday": "1945-23-04",
+    "ip": "87.127.69.18",
+    "foo": "bar",
+    "profile": {
+        "about": "High exactly notice wrong. Sort matter somebody for.\nRoom career film.\nWait read particular pattern middle.",
+        "bio": "Direction else least off buy room such cell. Water use heart play science."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
